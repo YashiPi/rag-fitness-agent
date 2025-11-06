@@ -11,7 +11,7 @@ This project implements a **Retrieval-Augmented Generation (RAG) AI Agent** for 
 
 ---
 
-## ✅ Key Features
+## Key Features
 
 | Feature            | Description                                                 |
 | ------------------ | ----------------------------------------------------------- |
@@ -26,7 +26,7 @@ This project implements a **Retrieval-Augmented Generation (RAG) AI Agent** for 
 
 ---
 
-## 🧠 Architecture Overview
+## Architecture Overview
 
 **RAG Workflow**
 
@@ -44,7 +44,7 @@ plan_step → retrieve_step → answer_step → reflect_step → Final Output
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Component           | Technology                     |
 | ------------------- | ------------------------------ |
@@ -58,7 +58,7 @@ plan_step → retrieve_step → answer_step → reflect_step → Final Output
 
 ---
 
-## 🚀 Local Setup
+## Local Setup
 
 ```bash
 python -m venv .venv
