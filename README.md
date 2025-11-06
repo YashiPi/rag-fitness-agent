@@ -108,11 +108,11 @@ Outputs:
 
 ## Deployment — Streamlit Cloud
 
-- Deployed Link:
+- Deployed Link: https://rag-qna-agent-ds2ycfcagm3vclmopzrxkq.streamlit.app/
 
 ---
 
-## 🔒 Safety Note
+## Safety Note
 
 This system only provides:
 
@@ -122,7 +122,7 @@ If a user asks about symptoms or health emergencies → model redirects to clini
 
 ---
 
-## 📌 Project Files
+## Project Files
 
 ```
 app_simple.py            # Clean Streamlit UI (with chat)
