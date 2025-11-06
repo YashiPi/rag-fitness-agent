@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables / secrets
+.env
+*.key
+.env.*.local
+
+# Chroma vectorstore data
+chroma_db/
+*.sqlite3
+index/ 
+*.pkl
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/state.json
+
+# Jupyter checkpoints (if any)
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
